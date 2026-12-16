@@ -995,6 +995,35 @@ section {
   padding: 24px;
 }
 
+.article-card.category-image-card {
+  isolation: isolate;
+  overflow: hidden;
+  position: relative;
+}
+
+.category-image-card::before {
+  background: rgba(255, 255, 255, 0.76);
+  content: "";
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: 1;
+}
+
+.category-image-card-bg {
+  height: 100%;
+  inset: 0;
+  object-fit: cover;
+  position: absolute;
+  width: 100%;
+  z-index: 0;
+}
+
+.category-image-card-copy {
+  position: relative;
+  z-index: 2;
+}
+
 .section-actions {
   display: flex;
   justify-content: center;
