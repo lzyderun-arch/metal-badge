@@ -502,6 +502,35 @@ section {
   padding: 0 24px 24px;
 }
 
+.coin-style-gallery {
+  background: var(--white);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.coin-style-card {
+  overflow: hidden;
+  padding: 0;
+}
+
+.coin-style-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background: #f1f2f2;
+  border-bottom: 1px solid var(--line);
+}
+
+.coin-style-card-body {
+  padding: 20px 24px 24px;
+}
+
+.coin-style-note {
+  margin: 18px 0 0;
+  color: var(--muted);
+}
+
 .product-style-showcase {
   background: #eef2f4;
   border-top: 1px solid var(--line);
